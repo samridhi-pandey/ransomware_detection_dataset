@@ -1,0 +1,14 @@
+﻿The files in the data/ directory are licensed under the Creative Commons
+Attribution 4.0 International License (CC BY 4.0).
+
+Copyright (c) 2026 Samridhi Pandey
+
+You are free to share and adapt the data for any purpose, including commercially,
+provided you give appropriate credit, link to the license, and indicate if changes
+were made.
+
+Full legal text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+The data contains numeric PE-header features and SHA-256 hashes only. Upstream
+sources (MalwareBazaar, theZoo, Sysinternals, PortableApps) remain subject to
+their own terms.

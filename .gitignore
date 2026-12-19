@@ -1,0 +1,10 @@
+# Never commit malware or keys
+*.zip
+*.exe
+*.dll
+*.bin
+*.7z
+mb_download/
+*.key
+.env
+__pycache__/
